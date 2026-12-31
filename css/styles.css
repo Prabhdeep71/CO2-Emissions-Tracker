@@ -1,0 +1,125 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: f4f4f4;
+
+}
+
+/* Navigation Links */
+nav a {
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #00cc66;
+
+}
+
+/* Sidebar */ 
+.sidebar {
+    min-height: 100vh;
+    border-right: 1px solid #ccc;
+}
+
+/* Sidebar Links */ 
+.sidebar .nav-link {
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.sidebar .nav-link:hover {
+    background-color: #e0e0e0;
+    border-radius: 5px;
+
+}
+
+/* Hauptbereich */
+main {
+    background-color: white;
+
+}
+
+/* Tabellen Styling */
+table {
+    background-color: white;
+
+}
+
+/* Footer */ 
+footer {
+    font-size: 14px;
+}
+
+/* Hero-Bereich */
+.hero-section {
+    background: linear-gradient(135deg, #e8f5e9, #ffffff);
+    padding: 30px;
+    border-radius: 15px;
+    border-left: 6px solid #198754;
+}
+
+.hero-section h2 {
+    font-weight: bold;
+    color: #1d3d2a;
+}
+
+.hero-section p {
+    font-size: 17px;
+    color: #333;
+}
+
+/* Statistik-Karten */
+.info-card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    height: 100%;
+}
+
+.info-card p {
+    margin: 0;
+    color: #555;
+
+}
+
+/* Suchfeld */
+#searchInput {
+    border-radius: 10px;
+    padding: 12px;
+}
+
+/* Tabelle */
+.table th {
+    vertical-align: middle;
+}
+
+.table button {
+    font-size: 12px;
+}
+
+/* Responsives Verhalten */
+@media (max-width: 768px) {
+    header.container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav {
+        margin-top: 15px;
+    }
+
+    .sidebar {
+        min-height: auto;
+        border-right: none;
+        border-bottom: 1px solid #ccc;
+    }
+
+    .hero-section {
+        padding: 20px;
+    }
+}
+
+
+
